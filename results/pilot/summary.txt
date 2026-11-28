@@ -1,0 +1,42 @@
+
+=== q7: Qwen/Qwen2.5-7B-Instruct  n=500
+  parse_flat               99.4  [  98.6,  100.0]
+  letter_mass              95.2  [  95.2,   95.2]
+  acc_L1                   85.0  [  81.8,   88.2]
+  acc_leaf_flat            47.8  [  43.2,   52.2]
+  acc_leaf_topdown         57.8  [  53.4,   62.0]
+  acc_leaf_path            57.6  [  53.2,   61.8]
+  A1_viol                  21.1  [  17.5,   24.8]
+  A1_noise_L1               1.4  [   0.9,    2.1]
+  A1_noise_flatparent       7.4  [   5.8,    9.1]
+  A1_excess                13.8  [  10.1,   17.4]
+  order_L1                  9.2  [   6.6,   11.8]
+  order_L2                 20.2  [  16.8,   23.8]
+  order_flat               60.6  [  56.2,   64.8]
+  order_flat_noise         16.6  [  14.3,   19.0]
+  iia_L1                    2.8  [   1.4,    4.4]
+  path_minus_topdown       -0.2  [  -0.6,    0.0]
+  path_minus_flat           9.8  [   5.6,   14.0]
+
+=== q3: Qwen/Qwen2.5-3B-Instruct  n=500
+  parse_flat               99.2  [  98.4,   99.8]
+  letter_mass             100.0  [ 100.0,  100.0]
+  acc_L1                   81.4  [  77.8,   84.8]
+  acc_leaf_flat            35.8  [  31.6,   40.0]
+  acc_leaf_topdown         44.6  [  40.2,   49.0]
+  acc_leaf_path            44.8  [  40.4,   49.2]
+  A1_viol                  38.3  [  34.1,   42.5]
+  A1_noise_L1               2.3  [   1.6,    3.1]
+  A1_noise_flatparent      15.4  [  13.3,   17.9]
+  A1_excess                22.9  [  18.7,   27.1]
+  order_L1                 15.0  [  12.0,   18.2]
+  order_L2                 35.0  [  30.8,   39.2]
+  order_flat               83.9  [  80.4,   87.1]
+  order_flat_noise         29.8  [  26.6,   32.9]
+  iia_L1                    8.4  [   6.2,   11.0]
+  path_minus_topdown        0.2  [   0.0,    0.6]
+  path_minus_flat           9.0  [   4.2,   14.0]
+
+K1 audit arm (every model: A1 excess >= 3 pts OR flat order flip >= 5%): PASS
+K2 method arm (some model: path - topdown >= +2 AND path - flat >= -1): KILL
+Paper goes ahead if K1 passes; K2 decides whether the decoder is a headline contribution.
