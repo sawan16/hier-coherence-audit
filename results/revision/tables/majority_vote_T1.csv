@@ -1,0 +1,4 @@
+tag,T1_seed13_layout,single_perm_mean,majority_T1,items_with_majority,items_no_majority
+amazon_q7,20.8,20.0,15.7,485,15
+dbpedia_q7,42.2,42.6,35.8,475,25
+dbpedia_q3,68.4,66.8,55.1,372,128

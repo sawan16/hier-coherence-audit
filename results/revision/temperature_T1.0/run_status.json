@@ -1,0 +1,7 @@
+{
+ "amazon_q7": "FAILED: ImportError: Using `bitsandbytes` 4-bit quantization requires bitsandbytes: `pip install -U bitsandbytes>=0.46.1`",
+ "amazon_q3": "done in 13.0 min",
+ "dbpedia_q7": "FAILED: ImportError: Using `bitsandbytes` 4-bit quantization requires bitsandbytes: `pip install -U bitsandbytes>=0.46.1`",
+ "dbpedia_q3": "done in 12.4 min",
+ "dbpedia_olmo": "FAILED: ImportError: Using `bitsandbytes` 4-bit quantization requires bitsandbytes: `pip install -U bitsandbytes>=0.46.1`"
+}
