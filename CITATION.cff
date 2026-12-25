@@ -6,6 +6,9 @@ authors:
     given-names: "Sawan"
     affiliation: "SRM University-AP"
     orcid: "https://orcid.org/0000-0002-2590-1097"
+  - family-names: "Prakash"
+    given-names: "Davuluri Bhanu"
+    affiliation: "Presidency University"
 version: "1.0.0"
 date-released: "2026-11-29"
 license: MIT
