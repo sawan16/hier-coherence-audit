@@ -2,7 +2,7 @@
 
 Code, prompts, per-item model outputs and analysis scripts for the paper:
 
-> Sawan Rai. *Do Zero-Shot LLM Classifiers Agree with Themselves Across a Label Hierarchy? A Noise-Anchored Coherence Audit.* Submitted to *Machine Learning and Knowledge Extraction* (MDPI), 2026.
+> Sawan Rai, Davuluri Bhanu Prakash. *Do Zero-Shot LLM Classifiers Agree with Themselves Across a Label Hierarchy? A Noise-Anchored Coherence Audit.* Submitted to *Machine Learning and Knowledge Extraction* (MDPI), 2026.
 
 ## What this study does
 
